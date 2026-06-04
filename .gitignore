@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.spec
+.venv/
+env/
+
+# SmartPick runtime
+SmartPickData/
+smartpick.db
+smartpick.db-shm
+smartpick.db-wal
+config.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Build artifacts
+*.exe
+*.ico
